@@ -11,10 +11,13 @@
 * Clean Code Katas: https://cleancoders.com/blog/2020-10-14-code-kata-consequences
 * Refactoring Katas: https://understandlegacycode.com/blog/5-coding-exercises-to-practice-refactoring-legacy-code/
 * Boring Technology: http://boringtechnology.club/
+* DRY Talk: https://www.youtube.com/watch?v=U-6KH8MKOQk
+* DRY Article: https://thevaluable.dev/dry-principle-cost-benefit-example/
 
 ## Technologies
 
 * Apache Kafka: https://www.gentlydownthe.stream/
+* React SubComponents: https://dev.to/shayanypn/buckle-with-react-sub-component-10ll
 
 ## Bash
 
